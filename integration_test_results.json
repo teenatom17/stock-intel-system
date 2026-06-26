@@ -1,0 +1,22 @@
+[
+  {
+    "ticker": "RELIANCE.NS",
+    "company_name": "Reliance Industries",
+    "timestamp": "2026-06-24T19:41:02.816935",
+    "market": {
+      "ticker": "RELIANCE.NS",
+      "company_name": "Reliance Industries",
+      "success": false,
+      "data": null,
+      "indicators": {},
+      "current_price": null,
+      "error": "No data found for ticker RELIANCE.NS"
+    },
+    "news": null,
+    "sentiment": null,
+    "pipeline_success": false,
+    "errors": [
+      "Market Agent failed: No data found for ticker RELIANCE.NS"
+    ]
+  }
+]

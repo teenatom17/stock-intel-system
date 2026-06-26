@@ -1,0 +1,33 @@
+# Multi-Agent Stock Intelligence System
+# Days 1-2 minimum + future days
+
+# Core
+python-dotenv==1.0.0
+
+# Days 1-2: Market Agent
+yfinance==0.2.33
+pandas==2.2.3
+numpy==1.26.4
+
+# Days 3-4: News Agent
+feedparser==6.0.10
+
+# Days 5-6: Sentiment Agent
+transformers==4.35.2
+torch==2.4.1
+nltk==3.8.1
+
+# Days 7-8: RAG Knowledge Agent
+sentence-transformers==2.2.2
+chromadb==0.4.24
+
+# Days 9-10: LLM Recommendation Agent
+groq==0.5.0
+
+# Days 11-12: Streamlit Dashboard
+#streamlit==1.30.0
+#plotly==5.18.0
+
+# Optional: Jupyter for development
+#jupyter==1.0.0
+#ipykernel==6.25.2
