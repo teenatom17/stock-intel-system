@@ -25,8 +25,8 @@ chromadb==0.4.24
 groq==0.5.0
 
 # Days 11-12: Streamlit Dashboard
-#streamlit==1.30.0
-#plotly==5.18.0
+streamlit==1.30.0
+plotly==5.18.0
 
 # Optional: Jupyter for development
 #jupyter==1.0.0
